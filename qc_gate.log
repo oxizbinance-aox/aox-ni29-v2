@@ -1,0 +1,4 @@
+qc_gate: PASS
+sha256 2fdcd808bb66ffe22ed0be6021e2feb2e31378bea505e1a7ff9427494bd3fc8f
+bytes 247243
+stories 46 regions {'EUROPE': 14, 'EAST ASIA': 3, 'S. & C. ASIA': 4, 'SE ASIA': 4, 'N. AMERICA': 7, 'MIDDLE EAST': 8, 'LATIN AMERICA': 2, 'OCEANIA': 1, 'AFRICA': 3}
